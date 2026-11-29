@@ -70,13 +70,12 @@ The arm supports two control modes:
 Robotic-Arm-ART/
 ├── README.md
 ├── LICENSE
-├── .gitignore
 ├── src/
 │   ├── angle_control/
 │   │   └── angle_control.ino          # Challenges 1 and 2
 │   └── inverse_kinematics/
 │       └── inverse_kinematics.ino     # Challenge 3
-└── media/                             # photos and diagrams
+└── media/                             # photos 
 ```
 
 ---
@@ -158,16 +157,6 @@ Angles are converted to degrees and limited to safe ranges (base 0–180°, shou
 - The IK sketch does not control the gripper (it stays at 90°).
 - The IK input accepts integer coordinates only.
 
----
-
-## Team
-
-Team of 4 members:
-
-- <!-- TODO: Name 1 -->
-- <!-- TODO: Name 2 -->
-- <!-- TODO: Name 3 -->
-- <!-- TODO: Name 4 -->
 
 ---
 
