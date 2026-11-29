@@ -31,7 +31,7 @@ The arm supports two control modes:
 | Arduino Nano | 1 | Main controller |
 | HC-05 Bluetooth module | 1 | Wireless link to the phone |
 | MG996R servo | 3 | Arm joints |
-| SG90 servo | 1 | Joint or gripper |
+| SG90 servo | 1 | gripper |
 | Blue LED | 1 | Bluetooth status |
 | Green LED | 1 | Power status |
 | Buzzer | 1 | Connection feedback / manual beep |
