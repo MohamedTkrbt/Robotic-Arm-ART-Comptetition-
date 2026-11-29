@@ -1,6 +1,6 @@
 # Robotic Arm – ART Competition
 
-A 4-DOF robotic arm controlled over Bluetooth from a phone, built with an Arduino Nano for the **Arduino Robotic Training (ART) 2026** competition, where our team finished **4th**.
+A 4-DOF robotic arm controlled over Bluetooth from a phone, built with an Arduino Nano for the **Arduino Robotic Training (ART) MAY 2026** competition, where our team finished **4th**.
 
 The arm supports two control modes:
 
